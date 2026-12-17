@@ -1,1 +1,1 @@
-FROM dunglas/frankenphp:1.14.1-php8.4-trixie@sha256:055ee96d7d3dc72e7017bdb0e538bb8f979420e166343528b11af6c53183dd2f
+FROM dunglas/frankenphp:1.14.2-php8.4-trixie@sha256:5eade7c40d35e579b42ac4d86f3d5c4448b45986ce1b19754cc8e352f92a9ad7
