@@ -46,7 +46,7 @@ RUN apt-get update \
 # ext/standard/php_smart_string.h, which 8.5 no longer ships.
 RUN install-php-extensions \
     bcmath gd intl pdo_mysql soap sockets xsl zip opcache \
-    igbinary-3.2.17RC1 redis-6.3.0 imagick-3.8.1 pcntl ftp mbstring
+    igbinary-3.2.17RC1 redis-6.4.0 imagick-3.8.1 pcntl ftp mbstring
 
 # What this image holds, so two of them can be compared without running anything.
 RUN mkdir -p /usr/local/share/mageos-frankenphp \
